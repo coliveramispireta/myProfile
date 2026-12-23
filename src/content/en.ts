@@ -42,7 +42,7 @@ export const en: Content = {
   ],
   projects: {
     title: "Projects",
-    intro: "Six systems from the inside: the problem, the process and the technical decisions. Names are omitted for confidentiality.",
+    intro: "Some of the projects I’ve built, among others. For each one: the problem, the process and the technical decisions. Names are omitted for confidentiality.",
     problemLabel: "The problem",
     roleLabel: "My role",
     processLabel: "How it works",
@@ -62,18 +62,39 @@ export const en: Content = {
           {
             title: "Payments and accounting for an international airline",
             items: [
-              "Develop and maintain accounting entries sent to SAP: card and cash sales, taxes, commissions, adjustments and reversals.",
-              "Investigate differences between settlements, deposits and sales, and fix accounting rules and validations.",
-              "Built the bulk upload of the merchant catalog with all-or-nothing validation.",
-              "Take each request from user analysis to release, and prepare the technical evidence for SOC audits.",
+              "I analyze, develop and maintain the process that takes card and cash sales all the way to SAP: loading processor files, reconciling them with bank deposits and tickets, generating accounting entries, validating and sending them. It covers taxes, commissions, debits, adjustments and reversals.",
+              "I investigate differences between settlements, deposits and sales, fix accounting rules, and handle chargebacks, refunds and unidentified items. I also built the bulk upload of the merchant catalog and the commission and settlement reports.",
+              "I take requests and incidents from user analysis through testing and release, and prepare the technical evidence for SOC audits.",
             ],
+            stack: "DB2 for i (stored procedures and SQL functions), Java, ExtJS, Python",
           },
           {
-            title: "Other systems",
+            title: "International e-invoicing for an airline",
             items: [
-              "Built single and global e-invoicing interfaces for several countries, for an international airline.",
-              "Take part in migrating payment modules from Java to NestJS microservices while staying compatible with the live system.",
+              "I built single and global invoicing interfaces for several countries: sign-up, access, stamping and invoice download. I worked on email verification by code, roles, sign-out on inactivity and ZIP download, and optimized the tables behind the stamping process.",
             ],
+            stack: "Next.js, TypeScript, AWS Cognito",
+          },
+          {
+            title: "Ticket pricing tool for fare auditing",
+            items: [
+              "I designed and built the desktop application auditors use to check a ticket’s fares and rules. It reads the ticket components from AS/400, queries the reservation system over SOAP and shows results live over WebSocket. It includes an updater with integrity checks and more than 200 automated tests.",
+            ],
+            stack: "React, FastAPI, Tauri, DB2",
+          },
+          {
+            title: "Human resources platform",
+            items: [
+              "Main contributor to the internal system for attendance, shifts and requests. Each request goes through the manager and then HR, with real-time notifications and an audit log. New hires and departures are synchronized between AS/400 and Active Directory. I also fixed DAST security findings.",
+            ],
+            stack: "Next.js, Flask, DB2, Socket.IO, Docker",
+          },
+          {
+            title: "Modernizing an airline’s payment system",
+            items: [
+              "I take part in migrating modules from Java to NestJS microservices while staying compatible with the live system. A gateway receives requests from the web and sends them over NATS to the microservices, which run the DB2 procedures.",
+            ],
+            stack: "NestJS, NATS, DB2",
           },
         ],
       },
@@ -84,7 +105,7 @@ export const en: Content = {
         groups: [
           {
             items: [
-              "Was responsible for the frontend: programming, architecture and technical support.",
+              "Was responsible for frontend development, along with architecture and technical support work.",
               "Built the frontend for requesting and approving access to the national laboratory system.",
             ],
           },
@@ -153,14 +174,14 @@ export const en: Content = {
       { title: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "ExtJS", "MUI", "Tailwind CSS"] },
       { title: "Backend", items: ["Python", "Flask", "FastAPI", "Java", "Node.js", "NestJS", "Express", "REST", "SOAP", "WebSocket"] },
       { title: "Data", items: ["DB2 for i (AS/400)", "Stored procedures", "PostgreSQL", "MySQL", "SQL Server", "MongoDB", "DynamoDB"] },
-      { title: "AWS serverless", items: ["Lambda", "API Gateway", "Cognito", "S3", "CloudFront", "EventBridge", "Serverless Framework"] },
+      { title: "AWS Cloud & Serverless", items: ["Lambda", "API Gateway", "Cognito", "S3", "CloudFront", "EventBridge", "Serverless Framework"] },
       { title: "Delivery and security", items: ["Docker", "Jenkins", "GitHub Actions", "Git", "Active Directory", "ISO/IEC 27001", "Scrum"] },
     ],
   },
   education: {
     title: "Education",
     studies: [
-      { period: "Degree in process", title: "University studies completed", place: "Universidad Tecnológica Baden Powell (UTBP), Mexico" },
+      { period: "Degree in process", title: "Computer and Administrative Systems, studies completed", place: "Universidad Tecnológica Baden Powell (UTBP), Mexico" },
       {
         period: "2023 – 2024",
         title: "Full Stack Web Developer, 800 hours",

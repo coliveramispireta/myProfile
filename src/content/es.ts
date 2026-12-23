@@ -41,7 +41,7 @@ export const es: Content = {
   ],
   projects: {
     title: "Proyectos",
-    intro: "Seis sistemas por dentro: el problema, el proceso y las decisiones técnicas. Los nombres se omiten por confidencialidad.",
+    intro: "Algunos de los proyectos que he desarrollado, entre otros. En cada uno cuento el problema, el proceso y las decisiones técnicas. Los nombres se omiten por confidencialidad.",
     problemLabel: "El problema",
     roleLabel: "Mi rol",
     processLabel: "Cómo funciona",
@@ -61,18 +61,39 @@ export const es: Content = {
           {
             title: "Medios de pago y contabilidad para una aerolínea internacional",
             items: [
-              "Desarrollo y mantengo la generación de asientos contables hacia SAP: ventas con tarjeta y efectivo, impuestos, comisiones, ajustes y reversas.",
-              "Investigo diferencias entre liquidaciones, depósitos y ventas, y corrijo reglas y validaciones contables.",
-              "Desarrollé la carga masiva del catálogo de comercios con validación de todo o nada.",
-              "Llevo cada requerimiento desde el análisis con el usuario hasta el pase, y preparo el sustento técnico para auditoría SOC.",
+              "Analizo, desarrollo y mantengo el proceso que lleva las ventas con tarjeta y efectivo hasta SAP: carga de archivos del procesador, conciliación con los depósitos del banco y con los boletos, generación de asientos, validaciones y envío. Abarca impuestos, comisiones, débitos, ajustes y reversas.",
+              "Investigo diferencias entre liquidaciones, depósitos y ventas, corrijo reglas contables y atiendo contracargos, reembolsos y partidas pendientes de identificar. También desarrollé la carga masiva del catálogo de comercios y reportes de comisiones y liquidaciones.",
+              "Llevo requerimientos e incidencias desde el análisis con el usuario hasta las pruebas y el pase, y preparo el sustento técnico para auditoría SOC.",
             ],
+            stack: "DB2 for i (procedimientos almacenados y funciones SQL), Java, ExtJS, Python",
           },
           {
-            title: "Otros sistemas",
+            title: "Facturación electrónica internacional para una aerolínea",
             items: [
-              "Construí interfaces de facturación electrónica individual y global para varios países, de una aerolínea internacional.",
-              "Participo en la migración de módulos de pagos de Java a microservicios NestJS, sin romper la compatibilidad con el sistema en uso.",
+              "Construí interfaces de facturación individual y global para varios países: registro, acceso, timbrado y descarga de comprobantes. Trabajé la verificación de correo por código, los roles, el cierre de sesión por inactividad y la descarga en ZIP, y optimicé las tablas del proceso de timbrado.",
             ],
+            stack: "Next.js, TypeScript, AWS Cognito",
+          },
+          {
+            title: "Cotizador de boletos para auditoría de tarifas",
+            items: [
+              "Diseñé y desarrollé la aplicación de escritorio con la que los auditores consultan tarifas y reglas de un boleto. Lee sus componentes en AS/400, consulta el sistema de reservas por SOAP y muestra los resultados en vivo por WebSocket. Incluye actualizador con verificación de integridad y más de 200 pruebas automatizadas.",
+            ],
+            stack: "React, FastAPI, Tauri, DB2",
+          },
+          {
+            title: "Plataforma de recursos humanos",
+            items: [
+              "Principal contribuidor del sistema interno de asistencia, turnos y solicitudes. Cada solicitud pasa por la jefatura y luego por RRHH, con notificaciones en tiempo real y registro de auditoría. Las altas y bajas se sincronizan entre AS/400 y Active Directory. También corregí hallazgos de seguridad DAST.",
+            ],
+            stack: "Next.js, Flask, DB2, Socket.IO, Docker",
+          },
+          {
+            title: "Modernización del sistema de pagos de una aerolínea",
+            items: [
+              "Participo en la migración de módulos de Java a microservicios NestJS, manteniendo la compatibilidad con el sistema en uso. Un gateway recibe las peticiones de la web y las envía por NATS a los microservicios, que ejecutan los procedimientos de DB2.",
+            ],
+            stack: "NestJS, NATS, DB2",
           },
         ],
       },
@@ -83,7 +104,7 @@ export const es: Content = {
         groups: [
           {
             items: [
-              "Tuve a cargo la parte frontend: programación, arquitectura y soporte técnico.",
+              "Tuve a cargo el desarrollo frontend, además de tareas de arquitectura y soporte técnico.",
               "Desarrollé el frontend para solicitar y aprobar accesos al sistema nacional de laboratorios.",
             ],
           },
@@ -152,14 +173,14 @@ export const es: Content = {
       { title: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "ExtJS", "MUI", "Tailwind CSS"] },
       { title: "Backend", items: ["Python", "Flask", "FastAPI", "Java", "Node.js", "NestJS", "Express", "REST", "SOAP", "WebSocket"] },
       { title: "Datos", items: ["DB2 for i (AS/400)", "Procedimientos almacenados", "PostgreSQL", "MySQL", "SQL Server", "MongoDB", "DynamoDB"] },
-      { title: "AWS serverless", items: ["Lambda", "API Gateway", "Cognito", "S3", "CloudFront", "EventBridge", "Serverless Framework"] },
+      { title: "AWS Cloud & Serverless", items: ["Lambda", "API Gateway", "Cognito", "S3", "CloudFront", "EventBridge", "Serverless Framework"] },
       { title: "Entrega y seguridad", items: ["Docker", "Jenkins", "GitHub Actions", "Git", "Active Directory", "ISO/IEC 27001", "Scrum"] },
     ],
   },
   education: {
     title: "Formación",
     studies: [
-      { period: "Titulación en trámite", title: "Estudios universitarios concluidos", place: "Universidad Tecnológica Baden Powell (UTBP), México" },
+      { period: "Titulación en trámite", title: "Sistemas Computacionales y Administrativos, estudios concluidos", place: "Universidad Tecnológica Baden Powell (UTBP), México" },
       {
         period: "2023 – 2024",
         title: "Full Stack Web Developer, 800 horas",

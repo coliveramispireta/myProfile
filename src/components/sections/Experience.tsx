@@ -14,13 +14,22 @@ export default function Experience({ experience }: { experience: Content["experi
                 <h3 className="text-xl font-semibold">{job.role}</h3>
                 <p className="mt-1 text-muted">{job.company}</p>
                 {job.groups.map((g, i) => (
-                  <div key={g.title ?? i} className="mt-4">
+                  <div key={g.title ?? i} className={g.title ? "mt-6" : "mt-4"}>
                     {g.title && <h4 className="font-semibold">{g.title}</h4>}
-                    <ul className="mt-1 list-disc space-y-1.5 pl-5 marker:text-accent">
-                      {g.items.map((t) => (
-                        <li key={t}>{t}</li>
-                      ))}
-                    </ul>
+                    {g.title ? (
+                      g.items.map((t) => (
+                        <p key={t} className="mt-2">
+                          {t}
+                        </p>
+                      ))
+                    ) : (
+                      <ul className="mt-1 list-disc space-y-1.5 pl-5 marker:text-accent">
+                        {g.items.map((t) => (
+                          <li key={t}>{t}</li>
+                        ))}
+                      </ul>
+                    )}
+                    {g.stack && <p className="mt-2 text-sm text-muted">{g.stack}</p>}
                   </div>
                 ))}
               </div>

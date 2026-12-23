@@ -33,7 +33,7 @@ export type Job = {
   period: string;
   role: string;
   company: string;
-  groups: { title?: string; items: string[] }[];
+  groups: { title?: string; items: string[]; stack?: string }[];
 };
 
 export type Content = {
