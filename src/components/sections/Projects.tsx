@@ -1,16 +1,17 @@
 import type { Content } from "@/content/types";
+import AccordionItem from "../ui/AccordionItem";
 import FlowDiagram from "../ui/FlowDiagram";
 import { ChevronIcon } from "../ui/Icons";
 import SectionHeading from "../ui/SectionHeading";
 
-/** Acordeón nativo (`details`): funciona sin JavaScript y con teclado. */
+/** Tarjetas desplegables: al abrir una se cierran las demás. */
 export default function Projects({ projects }: { projects: Content["projects"] }) {
   return (
     <section id="proyectos" className="wrap py-20 lg:py-28">
       <SectionHeading title={projects.title} intro={projects.intro} />
       <div className="mt-12 grid gap-4">
         {projects.items.map((p) => (
-          <details key={p.id} id={p.id} className="group rounded-2xl border border-line bg-surface">
+          <AccordionItem key={p.id} group="proyectos" id={p.id} className="group rounded-2xl border border-line bg-surface">
             <summary className="flex items-start gap-4 rounded-2xl p-5 sm:p-8">
               <div className="min-w-0 flex-1">
                 <h3 className="display text-xl sm:text-2xl">{p.title}</h3>
@@ -58,7 +59,7 @@ export default function Projects({ projects }: { projects: Content["projects"] }
                 ))}
               </ul>
             </div>
-          </details>
+          </AccordionItem>
         ))}
       </div>
     </section>
