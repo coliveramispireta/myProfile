@@ -106,8 +106,11 @@ export const en: Content = {
           {
             items: [
               "Was responsible for frontend development, along with architecture and technical support work.",
-              "Built the frontend for requesting and approving access to the national laboratory system.",
+              "Built the module for requesting access to the national laboratory system: a four-step sign-up with facility search, email verification by code, selection of diseases and tests, and a PDF authorization.",
+              "Built the dashboard where administrators approve or reject requests, check the history and review yearly indicators and a map.",
+              "Prepared a prototype to renew the system’s interface, with a public portal, sign-in and a sample dashboard.",
             ],
+            stack: "Next.js, React, TypeScript, Tailwind CSS, Highcharts, Leaflet",
           },
         ],
       },
@@ -118,7 +121,9 @@ export const en: Content = {
         groups: [
           {
             items: [
-              "Built and maintained interfaces for the national laboratory information system and supported its users nationwide.",
+              "Built and maintained interfaces for the national laboratory information system.",
+              "Supported its users nationwide, which gave me first-hand knowledge of their day-to-day problems.",
+              "Worked with the backend team to integrate features, propose improvements and develop new projects.",
             ],
           },
         ],
@@ -130,8 +135,11 @@ export const en: Content = {
         groups: [
           {
             items: [
-              "Created the department’s sample traceability system, from process analysis to rollout and training.",
-              "During the COVID-19 emergency I led the data entry team and supervised the laboratory’s pre-analysis groups.",
+              "Created the department’s sample traceability system: process analysis, architecture, development, security, rollout and training.",
+              "The system covers a sample’s full journey: reception, data entry, delivery to the destination laboratory, and rejections with their reason.",
+              "Handled its support, maintenance and improvement, in direct contact with the staff who used it.",
+              "During the COVID-19 emergency I led the data entry team through the pandemic waves and supervised the laboratory’s pre-analysis groups.",
+              "Coordinated and reported on the pre-analysis workflow to keep operations in order.",
             ],
           },
         ],

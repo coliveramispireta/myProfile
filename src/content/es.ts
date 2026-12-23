@@ -105,8 +105,11 @@ export const es: Content = {
           {
             items: [
               "Tuve a cargo el desarrollo frontend, además de tareas de arquitectura y soporte técnico.",
-              "Desarrollé el frontend para solicitar y aprobar accesos al sistema nacional de laboratorios.",
+              "Desarrollé el módulo para solicitar acceso al sistema nacional de laboratorios: un registro en cuatro pasos con búsqueda del establecimiento, validación del correo por código, elección de enfermedades y exámenes, y autorización en PDF.",
+              "Construí el panel donde los administradores aprueban o rechazan solicitudes, consultan el historial y revisan indicadores por año y un mapa.",
+              "Preparé un prototipo para renovar la interfaz del sistema, con portal público, inicio de sesión y tablero de muestras.",
             ],
+            stack: "Next.js, React, TypeScript, Tailwind CSS, Highcharts, Leaflet",
           },
         ],
       },
@@ -117,7 +120,9 @@ export const es: Content = {
         groups: [
           {
             items: [
-              "Desarrollé y mantuve interfaces del sistema nacional de información de laboratorios y atendí a sus usuarios a nivel nacional.",
+              "Desarrollé y mantuve interfaces del sistema nacional de información de laboratorios.",
+              "Atendí a sus usuarios a nivel nacional, lo que me permitió conocer de primera mano los problemas del día a día.",
+              "Trabajé con el equipo de backend para integrar funcionalidades, proponer mejoras y desarrollar nuevos proyectos.",
             ],
           },
         ],
@@ -129,8 +134,11 @@ export const es: Content = {
         groups: [
           {
             items: [
-              "Creé el sistema web de trazabilidad de muestras del área, desde el análisis del flujo hasta la puesta en marcha y la capacitación.",
-              "Durante la emergencia por COVID-19 lideré al equipo de digitación y supervisé los grupos de preanálisis del laboratorio.",
+              "Creé el sistema web de trazabilidad de muestras del área: análisis del flujo, arquitectura, desarrollo, seguridad, puesta en marcha y capacitación.",
+              "El sistema cubre el recorrido completo de la muestra: recepción, digitación, entrega al laboratorio de destino y rechazos con su motivo.",
+              "Me encargué de su soporte, mantenimiento y mejora, en contacto directo con el personal que lo usaba.",
+              "Durante la emergencia por COVID-19 lideré al equipo de digitación en las olas de la pandemia y supervisé los grupos de preanálisis del laboratorio.",
+              "Coordiné y reporté el flujo de trabajo de preanálisis para mantener la operación en orden.",
             ],
           },
         ],

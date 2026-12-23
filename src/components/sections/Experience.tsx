@@ -43,7 +43,7 @@ export default function Experience({ experience }: { experience: Content["experi
                           ))}
                         </ul>
                       )}
-                      {g.stack && <p className="mt-2 text-sm text-muted">{g.stack}</p>}
+                      {g.stack && <p className="mt-3 text-sm text-muted">{g.stack}</p>}
                     </div>
                   ))}
                 </div>
