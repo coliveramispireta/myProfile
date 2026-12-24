@@ -14,7 +14,7 @@ export default function Portfolio({ content }: { content: Content }) {
     "@type": "Person",
     name: site.name,
     url: site.url,
-    image: `${site.url}/carlos.webp`,
+    image: `${site.url}/carlos-foto.webp`,
     jobTitle: content.hero.role,
     description: content.meta.description,
     email: `mailto:${site.email}`,

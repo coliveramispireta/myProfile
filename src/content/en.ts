@@ -32,7 +32,7 @@ export const en: Content = {
     cv: "Download CV",
     cvNote: "PDF in Spanish",
     contact: "Let’s talk",
-    photoAlt: "Illustrated portrait of Carlos Olivera Mispireta, bearded, in a navy T-shirt and a gold chain",
+    photoAlt: "Photo of Carlos Olivera Mispireta smiling, with a beard, glasses and a black blazer",
   },
   facts: [
     { label: "Experience", value: "6+ years in development" },

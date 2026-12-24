@@ -26,7 +26,7 @@ export default function Hero({ hero, facts }: { hero: Content["hero"]; facts: Co
         <div className="relative mx-auto w-full max-w-[27rem] overflow-hidden lg:max-w-[30rem] rounded-b-2xl">
           <div className="absolute inset-x-0 bottom-0 h-[80%] rounded-2xl bg-gold" />
           <Image
-            src="/carlos.webp"
+            src="/carlos-foto.webp"
             alt={hero.photoAlt}
             width={960}
             height={960}

@@ -31,7 +31,7 @@ export const es: Content = {
       "Soy Carlos Olivera Mispireta. Llevo más de 6 años creando aplicaciones web para aerolíneas y salud pública: entiendo el proceso con quien lo usa, diseño la solución, la construyo y la acompaño en producción.",
     cv: "Descargar CV",
     contact: "Conversemos",
-    photoAlt: "Retrato ilustrado de Carlos Olivera Mispireta, con barba, polo azul marino y cadena dorada",
+    photoAlt: "Foto de Carlos Olivera Mispireta sonriendo, con barba, lentes y saco negro",
   },
   facts: [
     { label: "Experiencia", value: "Más de 6 años en desarrollo" },
